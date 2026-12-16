@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Vaccination Drive</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Vaccination Drive Management</h1>
+    <p>Book your vaccination slot easily!</p>
+</header>
+
+<div class="container">
+
+    <h2>Patient Registration</h2>
+
+    <form action="patients" method="post">
+        <input type="hidden" name="action" value="register">
+
+        <input type="text" name="name" placeholder="Patient Name" required>
+
+        <input type="number" name="age" placeholder="Age" min="1" required>
+
+        <input type="tel" name="phone" placeholder="Phone Number" required>
+
+        <button type="submit">Register</button>
+    </form>
+
+    <hr>
+
+    <h2>Book Vaccination Slot</h2>
+
+    <form action="patients" method="post">
+        <input type="hidden" name="action" value="book">
+
+        <input type="number" name="id" placeholder="Patient ID" min="1" required>
+
+        <select name="vaccine" required>
+            <option value="">Select Vaccine</option>
+            <option value="Covishield">Covishield</option>
+            <option value="Covaxin">Covaxin</option>
+        </select>
+
+        <input type="date" name="date" required>
+
+        <input type="time" name="time" required>
+
+        <button type="submit">Book Slot</button>
+    </form>
+
+    <hr>
+
+    <h2>Admin Verification</h2>
+
+    <form action="patients" method="post">
+        <input type="hidden" name="action" value="complete">
+
+        <input type="number" name="id" placeholder="Patient ID" min="1" required>
+
+        <button type="submit">Verify Vaccination</button>
+    </form>
+
+    <hr>
+
+    <h2>Get Vaccination Certificate</h2>
+
+    <form action="patients" method="post">
+        <input type="hidden" name="action" value="certificate">
+
+        <input type="number" name="id" placeholder="Patient ID" min="1" required>
+
+        <button type="submit">Generate Certificate</button>
+    </form>
+
+    <hr>
+
+    <h2>View Registered Patients</h2>
+
+    <a href="patients">
+        <button type="button">View Patients</button>
+    </a>
+
+</div>
+
+<footer>
+    <p>Vaccination Drive Management System | Mini Project</p>
+</footer>
+
+</body>
+</html>
